@@ -1,6 +1,6 @@
 Your backend service if it returns primitive response(only string, number etc.), you can use like this.
 
-*** https://hwasampleapi.firebaseio.com/dogs/0/code.json
+- https://hwasampleapi.firebaseio.com/dogs/0/code.json
 
 
 ```dart
