@@ -1,4 +1,4 @@
-My youtube channel: [https://www.youtube.com/channel/UCdUaAKTLJrPZFStzEJnpQAg?view_as=subscriber](HardwareAndro)
+My youtube channel: [https://www.youtube.com/hardwareandro](HardwareAndro)
 
 ***
 
